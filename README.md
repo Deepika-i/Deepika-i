@@ -93,6 +93,18 @@ const deepika = {
 <a href="https://homeease-rho.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-DC143C?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d0d0d" alt="Live demo" /></a>
 <a href="https://github.com/Deepika-i/HomeEase"><img src="https://img.shields.io/badge/REPOSITORY-800020?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0d0d" alt="Repository" /></a>
 
+### 🍔 Food Flow
+*A food delivery application built with React Native and Expo.*
+
+<img src="https://img.shields.io/badge/React_Native-800020?style=for-the-badge&logo=react&logoColor=white&labelColor=0d0d0d" alt="React Native" />
+<img src="https://img.shields.io/badge/Expo-800020?style=for-the-badge&logo=expo&logoColor=white&labelColor=0d0d0d" alt="Expo" />
+<img src="https://img.shields.io/badge/Firebase-800020?style=for-the-badge&logo=firebase&logoColor=white&labelColor=0d0d0d" alt="Firebase" />
+
+<br/><br/>
+
+<a href="https://foodflow-bice.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-DC143C?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d0d0d" alt="Live demo" /></a>
+<a href="https://github.com/Deepika-i/Food-Flow"><img src="https://img.shields.io/badge/REPOSITORY-800020?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0d0d" alt="Repository" /></a>
+
 </td>
 </tr>
 </table>
